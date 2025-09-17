@@ -56,7 +56,7 @@ I got the job done | 0.9407746
 Just run the chatbot file and enter sentences for now. It'll get better I promise.
 
 ```bash
-git clone https://github.com/ammarasmro/chatbot-sentiment-analyzer.git
+git clone https://github.com/tetratensor/chatbot-sentiment-analyzer.git
 cd chatbot-sentiment-analyzer
 python3 chatbot.py
 ```
